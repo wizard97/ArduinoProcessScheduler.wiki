@@ -3,8 +3,8 @@ Welcome to the ArduinoProcessScheduler wiki!
 # Usage
 - [Installation](../Installation)
 - [Basic Usage](../Basic-Usage)
-    * [The Scheduler]()
-    * [Creating Custom Processes]()
+    1. [The Scheduler]()
+    2. [Creating Custom Processes]()
 - [Advanced Usage]()
     * [Process Statistics]()
     * [Process Timeouts]()
