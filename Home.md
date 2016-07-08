@@ -12,5 +12,5 @@ Welcome to the ArduinoProcessScheduler wiki!
     * [Exception Handling]()
 
 # API Documentation
-- [Scheduler API]()
-- [Process API]()
+- [Scheduler API](Scheduler-API)
+- [Process API](Process-API)
