@@ -5,10 +5,13 @@ A Scheduler oversees and manages Processes. There should only be one Scheduler i
 
 Scheduler sched; // Create a global Scheduler object
 
-void setup() {
+void setup() 
+{
 }
 
-void loop() {
+void loop() 
+{
+    sched.run();
 }
 
 ```
