@@ -53,3 +53,8 @@ Do whatever you need to do to put this Process into an enabled state.
 ### onEnable()
 Do whatever you need to do to undo what onEnable() did.
 
+
+## `handleWarning(ProcessWarning warning)`
+This method is not related to any of the above. If the Scheduler encounters an error condition with this Process, this handler will be called with the appropriate warning/error. Currently, here are the possible errors/warnings:
+  - `WARNING_PROC_OVERSCHEDULED`
+  - `ERROR_PROC_TIMED_OUT` (only available with _PROCESS_TIMEOUT_INTERRUPTS compile option)
