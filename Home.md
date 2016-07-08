@@ -1,7 +1,7 @@
 Welcome to the ArduinoProcessScheduler wiki!
 
 # Usage
-- [Installation](../Installation)
+- [Installation](Installation)
 - [Basic Usage](../Basic-Usage)
     1. [The Scheduler]()
     2. [Creating Custom Processes]()
