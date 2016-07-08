@@ -1,6 +1,22 @@
 First you should understand the 3 possible states a Process can be in and how it transitions between them. The state diagram would look something like this:
 
+
+***
+
  **Destroyed**  <=======> **Disabled** <=========> **Enabled**
+
+<dl>
+  <dt><strong>Destroyed</strong></dt>
+  <dd>A process not part of the scheduler chain.</dd>
+
+  <dt><strong>Disabled</strong></dt>
+  <dd>A process part of the scheduler chain, but not being serviced.</dd>
+
+  <dt><strong>Enabled</strong></dt>
+  <dd>A process part of the scheduler chain, and being serviced.</dd>
+</dl>
+
+***
 
 For example, a `Disabled` process can become either `Destroyed` or `Enabled` in one state transition, but an `Enabled` Process can not. In-between each state transition, the following `Process` methods are automatically called. You can implement them as needed.
 
