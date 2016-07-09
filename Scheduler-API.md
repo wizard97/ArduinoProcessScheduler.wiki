@@ -1,5 +1,5 @@
 # Public Methods
-```
+```c++
 /*************** Methods to Perform Actions on Processes ****************/
 // NOTE: These can also be called directly on the Process object
 // example process.add()
