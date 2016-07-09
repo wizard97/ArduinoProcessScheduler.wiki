@@ -7,9 +7,9 @@ Welcome to the ArduinoProcessScheduler wiki!
     2. [Creating Custom Processes](Custom-Processes)
     3. [Process Callback Methods](Process-Callback-Methods)
 - [Advanced Usage]()
-    * [Process Statistics]()
-    * [Process Timeouts]()
-    * [Exception Handling]()
+    * [Process Statistics Monitoring](Process-Statistics-Monitoring)
+    * [Process Timeouts](Process-Timeouts)
+    * [Exception Handling](Exception-Handling)
 
 # API Documentation
 - [Scheduler API](Scheduler-API)
