@@ -1,5 +1,5 @@
 # Public
-```
+```c++
 /*
     * @param manager: The scheduler overseeing this Process
     * @param priority: The prority of this Process defined in config.h
@@ -173,7 +173,7 @@
 
 
 # Protected
-```
+```c++
 
 #ifdef _PROCESS_EXCEPTION_HANDLING
 
