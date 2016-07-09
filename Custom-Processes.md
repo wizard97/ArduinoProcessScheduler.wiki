@@ -1,6 +1,6 @@
 # The Abstract Process Base Class
 
-A service can be thought of as job or a task that needs to be serviced at certain times. Each Process had be scheduled to run Periodically, Constantly, or Periodically/Constantly with a set number of run iterations.
+A Process can be thought of as job or a task that needs to be serviced at certain times. Each Process had be scheduled to run Periodically, Constantly, or Periodically/Constantly with a set number of run iterations.
 
 Each project will have multiple services, here are some examples of `Processes`:
   - A Process to handle user input
