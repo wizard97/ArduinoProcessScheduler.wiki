@@ -8,7 +8,7 @@ Each project will have multiple services, here are some examples of `Processes`:
   - A Process to update a display
 
 `Process` is an abstract base class that should be extended to handle your particular Process (such as the examples mentioned above). Take a look at the constructor:
-```
+```c++
     /*
     * @param manager: The scheduler overseeing this Process
     * @param priority: The prority of this Process defined in config.h
@@ -23,14 +23,14 @@ Each project will have multiple services, here are some examples of `Processes`:
 ```
 
 The scheduler's will call the following virtual function as an entry point when it is time for you service to run:
-```
+```c++
     virtual void service();
 ```
 
 
 # Your First Process
 It is your job to subclass the Process class to create your custom Process. You are required to implement the `virtual void service()` method. Let's continue with the example:
-```
+```c++
 #include <ProcessScheduler.h>
 
 // Create my custom process SayHelloProcess
@@ -74,7 +74,7 @@ That's it, you have created your first process! I recommend moving your custom P
 
 # Multiple Processes
 In the previous example there was only one process, not a very exciting demo... Thanks to the magic of OOP and polymorphism, I can create different custom Process subclasses (maybe a SayGoodByeProcess), or even add multiple instances of the same Process to the scheduler. Consider this:
-```
+```c++
 SayHelloProcess myProc1(sched, HIGH_PRIORITY, 1000, RUNTIME_FOREVER);
 SayHelloProcess myProc2(sched, HIGH_PRIORITY, 2000, RUNTIME_FOREVER);
 ```
