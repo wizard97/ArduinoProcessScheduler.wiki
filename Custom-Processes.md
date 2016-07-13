@@ -2,7 +2,7 @@
 
 A Process can be thought of as job or a task that needs to be serviced at certain times. Each Process had be scheduled to run Periodically, Constantly, or Periodically/Constantly with a set number of run iterations.
 
-Each project will have multiple services, here are some examples of `Processes`:
+Each project will have multiple Processes, here are some examples of `Processes`:
   - A Process to handle user input
   - A Process to run a basic Webserver
   - A Process to update a display
