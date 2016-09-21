@@ -2,7 +2,7 @@ TODO
 
 Process can raise and catch custom exceptions using `raiseException()` and `handleException()`.
 
-Return true from `handleException()` to catch the Exception, otherwise `scheduler.handleException()` will be called to catch the exception.
+Return true from `handleException()` to catch the Exception, otherwise it will propagate down to the scheduler overseeing it, and `scheduler.handleException()` will be called to catch the exception.
 
 Create your own custom exceptions using enums:
 
